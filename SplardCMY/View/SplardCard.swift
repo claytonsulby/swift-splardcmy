@@ -24,6 +24,7 @@ struct SplardCard: View {
                     )
                     )
                 .frame(width: 300, height: 500)
+            
             VStack(alignment: .leading) {
                 HStack{
                     Text(splard.name)
